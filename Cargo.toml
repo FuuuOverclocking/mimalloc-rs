@@ -1,0 +1,14 @@
+[package]
+name = "mimalloc-rs"
+version = "0.1.0"
+edition = "2021"
+description = "Rust wrapper for mimalloc with custom memory sources"
+
+[dependencies]
+allocator-api2 = "0.4"
+
+[dev-dependencies]
+libc = "0.2"
+
+[build-dependencies]
+cc = "1"
